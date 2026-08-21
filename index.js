@@ -17,7 +17,7 @@ app.listen(PORT, () => {
 const botOptions = {
     host: 'k12vanilla.aternos.me', // TÙY CHỈNH: Thay bằng IP Aternos của bạn
     port: 47071,                           // Cổng mặc định (giữ nguyên nếu là Java)
-    username: '',             // TÙY CHỈNH: Tên của bot trong game
+    username: 'nhatanhAFK',             // TÙY CHỈNH: Tên của bot trong game
     version: '1.21.4'                      // TÙY CHỈNH: Phiên bản Minecraft của server
 };
 
